@@ -23,6 +23,7 @@ JPEGirls Deluxe Pro menyediakan beberapa fitur pengolahan citra dasar, antara la
 - Mengubah brightness dan contrast  
 - Undo dan redo perubahan  
 - Operasi transformasi gambar (misalnya rotasi atau translasi sesuai implementasi)
+- Dan masih banyak lagi
 
 Aplikasi ini cukup dijalankan melalui satu file utama, tanpa library eksternal tambahan.
 
@@ -36,4 +37,4 @@ python JPEGirls.py
 ---
 
 ## Tujuan Pembuatan
-Proyek ini dibuat untuk memenuhi tugas praktikum Pengolahan Citra Digital serta memahami dasar-dasar manipulasi gambar menggunakan bahasa pemrograman Python.
+Proyek ini dibuat untuk memenuhi Tugas Besar Praktikum Pengolahan Citra Digital serta memahami dasar-dasar manipulasi gambar menggunakan bahasa pemrograman Python.
